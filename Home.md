@@ -1,4 +1,6 @@
-# Publications that use eFEL
+# Publications and Software Packages Using eFEL
+ 
+## Publications using eFEL
 
 * Alessio Paolo Buccino, Tanguy Damart, Julian Bartram, Darshan Mandge, Xiaohan Xue, Mickael Zbili, Tobias Gänswein, Aurélien Jaquier, Vishalini Emmenegger, Henry Markram, Andreas Hierlemann, and Werner Van Geit\.
 **A Multimodal Fitting Approach to Construct Single\-Neuron Models With Patch Clamp and High\-Density Microelectrode Arrays**\.
@@ -106,3 +108,24 @@ August 2019\.
 [doi:10\.3389/fninf\.2018\.00049](https://doi.org/10.3389/fninf.2018.00049)\.  
 
 
+## Software Packages
+* https://github.com/BlueBrain/neuroagent
+* https://github.com/BlueBrain/psp-validation
+* https://github.com/Olimaol/CompNeuroPy
+* https://github.com/BlueBrain/emodel-generalisation
+* https://github.com/BlueBrain/BluePyEModel
+* https://github.com/BlueBrain/EModelRunner
+* https://github.com/appukuttan-shailesh/DemoTestUnit
+* https://github.com/dbbs-lab/arborize
+* https://github.com/dbbs-lab/models
+* https://github.com/KaliLab/hippounit
+* https://github.com/BlueBrain/BluePyEfe
+* https://github.com/brian-team/brian2modelfitting
+* https://github.com/simetenn/uncertainpy
+* https://github.com/BlueBrain/BluePyOpt
+
+## Other Software Repositories Using eFEL
+* https://github.com/apdavison/ebrains-workflow-components
+* https://github.com/BlueBrain/bbp-workflow-svc
+* https://github.com/schienstockd/ceceliaDocker
+* https://github.com/BlueBrain/e-model-packager
