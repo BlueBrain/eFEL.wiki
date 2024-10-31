@@ -109,30 +109,37 @@ August 2019\.
 
 
 ## Software Packages
-* https://github.com/BlueBrain/neuroagent
-* https://github.com/BlueBrain/psp-validation
-* https://github.com/Olimaol/CompNeuroPy
-* https://github.com/BlueBrain/emodel-generalisation
-* https://github.com/BlueBrain/BluePyEModel
-* https://github.com/BlueBrain/EModelRunner
-* https://github.com/appukuttan-shailesh/DemoTestUnit
-* https://github.com/dbbs-lab/arborize
-* https://github.com/dbbs-lab/models
-* https://github.com/KaliLab/hippounit
-* https://github.com/BlueBrain/BluePyEfe
-* https://github.com/brian-team/brian2modelfitting
-* https://github.com/simetenn/uncertainpy
-* https://github.com/BlueBrain/BluePyOpt
+* BluePyEModel: Electrical Neuron model building pipeline https://github.com/BlueBrain/BluePyEModel
+* BluePyOpt: Blue Brain Python Optimisation Library: https://github.com/BlueBrain/BluePyOpt
+* BluePyEfe: Blue Brain Python E-feature extraction: https://github.com/BlueBrain/BluePyEfe
+* Repository for Reva et al, 2023: https://github.com/BlueBrain/SSCxEModelExamples
+* Repository for Buccino et al., 2024: https://github.com/alejoe91/multimodalfitting
+* emodel-generalisation: Generalisation of electrical models of neurons with MCMC: https://github.com/BlueBrain/emodel-generalisation
+* psp-validation: Validation of Post Synaptic Potentials (PSPs): https://github.com/BlueBrain/psp-validation
+* bbp-workflow: Automated pipelines of batch jobs using Python and the Luigi framework. https://github.com/BlueBrain/bbp-workflow
+* uncertainty: Python toolbox for uncertainty quantification and sensitivity analysis, tailored towards computational neuroscience: https://github.com/simetenn/uncertainpy
+* Hippounit: validation tests for models of the hippocampus, based on the SciUnit framework and the NeuronUnit package: https://github.com/KaliLab/hippounit
+* neuroagent: LLM agent made to communicate with different neuroscience-related tools: https://github.com/BlueBrain/neuroagent
+* e-model-packager: Creates e-model packages from circuits: https://github.com/BlueBrain/e-model-packager
+* Scidash: enables the reproducible execution and visualization of data-driven unit test (SciUnit) for assessing model quality.: https://github.com/MetaCell/scidash
+* neuronunit: package for data-driven validation of neuron and ion channel models using SciUnit:  https://github.com/scidash/neuronunit
+* CompNeuroPy: General package for computational neuroscience with ANNarchy https://github.com/Olimaol/CompNeuroPy
+* EModelRunner: Runs cells from stand-alone packages: https://github.com/BlueBrain/EModelRunner
+* arborize: Package that allows Arbor-like descriptions of cell models for NEURON: https://github.com/dbbs-lab/arborize
+* brian2modelfitting: Model fitting toolbox for the Brian 2 simulator: https://github.com/brian-team/brian2modelfitting
+* NESTNeuronUnit: NEST ADEXP single cell model optimizable via NeuronUnit and BluePyOpt: https://github.com/russelljjarvis/NESTNeuronUnit
+* SpikOpt: Multiobjective Optimization Tool for Neural Models: https://github.com/ForthePareto/SpikOpt
+* Neural-Model-Optimization-toolkit: https://github.com/ASquaredM/Neural-Model-Optimization-toolkit
+* neuroptimus-hippoUnit: Neuroptimus is a graphical tool for fitting the parameters of neuronal models: https://github.com/eslam69/neuroptimus-hippoUnit
 
 ## Other Software Repositories Using eFEL
+* synaptic_platicity: Synaptic Plasticity Notebook https://github.com/lbologna/synaptic_platicity
+* Repository for Tomko et al. (2023): https://github.com/tomko-neuron/ETDP-CA1
+* https://github.com/dbbs-lab/models
 * https://github.com/apdavison/ebrains-workflow-components
 * https://github.com/BlueBrain/bbp-workflow-svc
 * https://github.com/schienstockd/ceceliaDocker
-* https://github.com/BlueBrain/e-model-packager
-* https://github.com/BlueBrain/bbp-workflow
 * https://github.com/jinyangp/road_segmentation
-* https://github.com/eslam69/neuroptimus-hippoUnit
-* https://github.com/tomko-neuron/ETDP-CA1
 * https://github.com/shivChitinous/songburst
 * https://github.com/nkoch1/CAMBAM_Workshop_Neuron_Excitability
 * https://github.com/coder2003lucky/axonstandardized_fork
@@ -140,8 +147,6 @@ August 2019\.
 * https://github.com/teobucci/computational-statistics
 * https://github.com/git-abra/Neuzy
 * https://github.com/Elsword016/BioGPT
-* https://github.com/BlueBrain/SSCxEModelExamples
-* https://github.com/alejoe91/multimodalfitting
 * https://github.com/ModelDBRepository/267384
 * https://github.com/mmmaurer/teamlab2022
 * https://github.com/BlueBrain/hippocampus-workshop
@@ -149,15 +154,10 @@ August 2019\.
 * https://github.com/xanderladd/EA_benchmarking
 * https://github.com/xanderladd/benchmarking_examples
 * https://github.com/ASquaredM/Azure-ND-Project-4
-* https://github.com/russelljjarvis/NESTNeuronUnit
-* https://github.com/ForthePareto/SpikOpt
-* https://github.com/ASquaredM/Neural-Model-Optimization-toolkit
 * https://github.com/filippoferrari/CX_Path_Integration
 * https://github.com/appukuttan-shailesh/TestUnitTemplate
-* https://github.com/scidash/neuronunit
+* https://github.com/appukuttan-shailesh/DemoTestUnit
 * https://github.com/russelljjarvis/ReducedModelOptimization
-* https://github.com/lbologna/synaptic_platicity
-* https://github.com/MetaCell/scidash
 * https://github.com/appukuttan-shailesh/DemoUnit
 * https://github.com/cerebunit/cerebmodels
 * https://github.com/russelljjarvis/scidashopt
