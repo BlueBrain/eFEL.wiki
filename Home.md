@@ -131,34 +131,31 @@ August 2019\.
 * SpikOpt: Multiobjective Optimization Tool for Neural Models: https://github.com/ForthePareto/SpikOpt
 * Neural-Model-Optimization-toolkit: https://github.com/ASquaredM/Neural-Model-Optimization-toolkit
 * neuroptimus-hippoUnit: Neuroptimus is a graphical tool for fitting the parameters of neuronal models: https://github.com/eslam69/neuroptimus-hippoUnit
+* Hodgkin-Huxley Neuron Builder web application integrated in the Human Brain Project - Brain Simulation Platform.: https://github.com/cnr-ibf-pa/hbp-bsp-hh-neuron-builder
 
 ## Other Software Repositories Using eFEL
 * synaptic_platicity: Synaptic Plasticity Notebook https://github.com/lbologna/synaptic_platicity
 * Repository for Tomko et al. (2023): https://github.com/tomko-neuron/ETDP-CA1
-* https://github.com/dbbs-lab/models
-* https://github.com/apdavison/ebrains-workflow-components
-* https://github.com/BlueBrain/bbp-workflow-svc
-* https://github.com/schienstockd/ceceliaDocker
-* https://github.com/jinyangp/road_segmentation
-* https://github.com/shivChitinous/songburst
-* https://github.com/nkoch1/CAMBAM_Workshop_Neuron_Excitability
-* https://github.com/coder2003lucky/axonstandardized_fork
-* https://github.com/TheBigRedDog/STDP-Spike-Timing-Extraction
-* https://github.com/teobucci/computational-statistics
-* https://github.com/git-abra/Neuzy
-* https://github.com/Elsword016/BioGPT
-* https://github.com/ModelDBRepository/267384
-* https://github.com/mmmaurer/teamlab2022
-* https://github.com/BlueBrain/hippocampus-workshop
-* https://github.com/mpinb/isf-installer
-* https://github.com/xanderladd/EA_benchmarking
-* https://github.com/xanderladd/benchmarking_examples
-* https://github.com/ASquaredM/Azure-ND-Project-4
-* https://github.com/filippoferrari/CX_Path_Integration
-* https://github.com/appukuttan-shailesh/TestUnitTemplate
-* https://github.com/appukuttan-shailesh/DemoTestUnit
-* https://github.com/russelljjarvis/ReducedModelOptimization
-* https://github.com/appukuttan-shailesh/DemoUnit
-* https://github.com/cerebunit/cerebmodels
-* https://github.com/russelljjarvis/scidashopt
-* https://github.com/cnr-ibf-pa/hbp-bsp-hh-neuron-builder
+* Cerebellum Models: https://github.com/dbbs-lab/models
+* All cerebellum related models for running validation tests in [CerebTests](https://github.com/cerebunit/cerebtests) against experimental data in [CerebData](https://github.com/cerebunit/cerebdata): https://github.com/cerebunit/cerebmodels
+* A library of [CWL](https://www.commonwl.org/) components for use in building neuroscience data analysis workflows: https://github.com/apdavison/ebrains-workflow-components
+* bbp-workflow launcher service: https://github.com/BlueBrain/bbp-workflow-svc
+* Package to construct models of songbird nucleus HVC: https://github.com/shivChitinous/songburst
+* Jupyter Notebooks for [2023 CAMBAM Workshop on Neuronal Excitability](https://www.crmath.ca/en/activities/#/type/activity/id/3927): https://github.com/nkoch1/CAMBAM_Workshop_Neuron_Excitability
+* Standardization updates to the axon research using NeuroGPU: https://github.com/coder2003lucky/axonstandardized_fork
+* STDP-Spike-Timing-Extraction : https://github.com/TheBigRedDog/STDP-Spike-Timing-Extraction
+* A sensitivity analysis on an extended infection model using [UQpy](https://github.com/SURGroup/UQpy/): https://github.com/teobucci/computational-statistics
+* Neuzy (https://neuzy.de/) is a neuroscientific software framework to create a population of optimized single cell, multi compartment models: https://github.com/git-abra/Neuzy
+* streamlit interface for BioGPT model from Microsoft: https://github.com/Elsword016/BioGPT
+* NeuroGPU + BBP TTPC Example: https://github.com/ModelDBRepository/267384
+* Analyzing BERT on a large multi-class classification problem: https://github.com/mmmaurer/teamlab2022
+* BBP hippocampus-workshop 2022: https://github.com/BlueBrain/hippocampus-workshop
+* Linux bash scripts used to automate the installation of 'In-Silico Framework' using Python 2 and Python 3: https://github.com/mpinb/isf-installer
+* NeuroGPU EA Benchmarking: https://github.com/xanderladd/EA_benchmarking
+* NeuroGPU benchmarking examples:https://github.com/xanderladd/benchmarking_examples
+* A Spiking Neuron Model for Path Integration in the Bee Brain (MSc project): https://github.com/filippoferrari/CX_Path_Integration
+* SciUnit library for demonstrating data-driven testing of electrophysiological features extracted from computational models: https://github.com/appukuttan-shailesh/TestUnitTemplate
+* Reduced Model Optimization: https://github.com/russelljjarvis/ReducedModelOptimization
+* scidashopt with Docker on the CENTOS spike server: https://github.com/russelljjarvis/scidashopt
+* Framework for image and flow cytometry analysis (Docker): https://github.com/schienstockd/ceceliaDocker
+* Road Segmentation - Extract roads from satellite images: https://github.com/jinyangp/road_segmentation
